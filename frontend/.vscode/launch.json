@@ -15,6 +15,17 @@
       "program": "lib/main.dart"
     },
     {
+      // Real Android phone connected with a USB cable.
+      // Turn on USB debugging on the phone and allow this computer.
+      // The preLaunchTask routes port 8000 through the cable, so no IP is needed.
+      "name": "NutriBite AI (Android phone USB)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "preLaunchTask": "Phone: adb reverse 8000",
+      "args": ["--dart-define=API_BASE_URL=http://127.0.0.1:8000"]
+    },
+    {
       // Android phone on the same Wi-Fi as this Mac.
       // 1. Find your Mac IP: ipconfig getifaddr en0
       // 2. Replace YOUR_MAC_IP below with that IP, for example 192.168.1.20

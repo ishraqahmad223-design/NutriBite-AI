@@ -4,7 +4,7 @@
     {
       "label": "Start Pixel6 emulator",
       "type": "shell",
-      "command": "${env:HOME}/Library/Android/sdk/emulator/emulator",
+      "command": "\"${env:HOME}/Library/Android/sdk/emulator/emulator\"",
       "args": ["-avd", "Pixel6"],
       "isBackground": true,
       "problemMatcher": [],
@@ -28,6 +28,15 @@
       "isBackground": true,
       "problemMatcher": [],
       "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      // Routes the phone's port 8000 to this Mac over the USB cable.
+      // Run it after each unplug, or let the phone launch config run it for you.
+      "label": "Phone: adb reverse 8000",
+      "type": "shell",
+      "command": "\"${env:HOME}/Library/Android/sdk/platform-tools/adb\" reverse tcp:8000 tcp:8000",
+      "problemMatcher": [],
+      "presentation": { "reveal": "silent", "panel": "shared", "clear": true }
     },
     {
       "label": "Flutter pub get",
