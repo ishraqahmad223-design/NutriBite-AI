@@ -40,6 +40,12 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
+# Keep the Flutter launch and task configs for the team
+!frontend/.vscode/
+!frontend/.vscode/**
+
+# Local test photos for the emulator
+frontend/test_images/
 
 # Logs
 *.log

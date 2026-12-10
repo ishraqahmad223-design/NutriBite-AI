@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Pixel6 emulator",
+      "type": "shell",
+      "command": "${env:HOME}/Library/Android/sdk/emulator/emulator",
+      "args": ["-avd", "Pixel6"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Start backend (uvicorn)",
+      "type": "shell",
+      "command": "./.venv/bin/uvicorn app.main:app --reload --port 8000",
+      "options": { "cwd": "${workspaceFolder}/../backend" },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Mirror emulator (scrcpy)",
+      "type": "shell",
+      "command": "/opt/homebrew/bin/scrcpy",
+      "args": ["--window-title=NutriBite AI (Pixel6)", "--max-size=900", "--stay-awake"],
+      "options": { "env": { "ADB": "${env:HOME}/Library/Android/sdk/platform-tools/adb" } },
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Flutter pub get",
+      "type": "shell",
+      "command": "flutter pub get",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}
