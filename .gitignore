@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+
+# Database files (local data)
+*.db
+*.sqlite
+*.sqlite3
+backend/nutribite.db
+
+# Models and datasets (too large for Git)
+ml/dataset/
+ml/models/*.h5
+ml/models/*.keras
+ml/models/*.pkl
+ml/models/*.joblib
+
+# Flutter / Dart
+frontend/.dart_tool/
+frontend/build/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/android/.gradle/
+frontend/ios/Pods/
+frontend/.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log

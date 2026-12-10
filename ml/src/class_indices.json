@@ -1,0 +1,17 @@
+{
+  "biryani": 0,
+  "chapati": 1,
+  "chicken_karahi": 2,
+  "chicken_tikka": 3,
+  "daal": 4,
+  "fried_rice": 5,
+  "haleem": 6,
+  "naan": 7,
+  "nihari": 8,
+  "pakora": 9,
+  "pizza": 10,
+  "pulao": 11,
+  "qorma": 12,
+  "samosa": 13,
+  "seekh_kebab": 14
+}
